@@ -1,1 +1,0 @@
-Página 2 del ejercicio
